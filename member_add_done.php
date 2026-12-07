@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>会員登録</title>
+    </head>
+    <body>
+        <?php
+            $name=$_POST['name'];
+            $password=$_POST['password'];
+            $email=$_POST['email'];
+            $jusyo=$_POST['jusyo'];
+            $name= htmlspecialchars($name);
+            $password= htmlspecialchars($password);
+            $email= htmlspecialchars($email);
+            $jusyo= htmlspecialchars($jusyo);
+
+            print '下記内容で登録しました。<br>';
+            print'<br>';
+            print '氏名：';
+            print $name;
+            print '<br>';
+            print 'パスワード：';
+            print $password;
+            print '<br>';
+            print 'メールアドレス：';
+            print $email;
+            print '<br>';
+            print '住所：';
+            print $jusyo;
+            print '<br>';
+        ?>
+    </body>
+</html>

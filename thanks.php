@@ -2,15 +2,15 @@
 <html lang="ja">
     <head>
         <meta charset="utf-8">
-        <title>ＰＨＰ基礎</title>
+        <title>アンケート入力</title>
     </head>
     <body>
         <?php
             $nickname=$_POST['nickname'];
-            $email=$_POST['email'];
+            $mailaddress=$_POST['mailaddress'];
             $goiken=$_POST['goiken'];
             $nickname= htmlspecialchars($nickname);
-            $email= htmlspecialchars($email);
+            $mailaddress= htmlspecialchars($mailaddress);
             $goiken= htmlspecialchars($goiken);
 
             print $nickname;
@@ -18,8 +18,8 @@
             print 'ご意見ありがとうございました<br>';
             print '頂いたご意見『';
             print $goiken;
-            print '』<br>';
-            print $email;
+            print ']<br>';
+            print $mailaddress;
             print 'にメールを送りましたのでご確認ください。';
         ?>
     </body>
